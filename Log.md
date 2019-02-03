@@ -7,4 +7,4 @@
 | [605](https://github.com/Macaulay2/M2/issues/605) | Active    | The Jupyter one. |
 | [909](https://github.com/Macaulay2/M2/issues/909) |           | `basis` gives incorrect result. |
 | [264](https://github.com/Macaulay2/M2/issues/264) |           | Fast exponentiation in prime characteristic.|
-| [880](https://github.com/Macaulay2/M2/issues/880) |           | Matrix operations over ZZ, not ZZ[]|
+| [880](https://github.com/Macaulay2/M2/issues/880) |           | Matrix operations over `ZZ`, not `ZZ[]`.|
