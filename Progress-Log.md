@@ -16,4 +16,7 @@ Next, may be try:
 [272](https://github.com/Macaulay2/M2/issues/272),
 [257](https://github.com/Macaulay2/M2/issues/257),
 [884](https://github.com/Macaulay2/M2/issues/884),
-[895](https://github.com/Macaulay2/M2/issues/895).
+[895](https://github.com/Macaulay2/M2/issues/895),
+[479](https://github.com/Macaulay2/M2/issues/479),
+[677](https://github.com/Macaulay2/M2/issues/677).
+Also, may be work on the local ring issues.
