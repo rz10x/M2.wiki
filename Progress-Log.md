@@ -6,7 +6,7 @@
 | [740](https://github.com/Macaulay2/M2/issues/740) | [Submitted](https://github.com/Macaulay2/M2/pull/920) | Small bug in `RingZZ::lower_content()`.
 | [736](https://github.com/Macaulay2/M2/issues/736) | [Submitted](https://github.com/Macaulay2/M2/pull/924) | `isHomogeneous` fails.
 | [607](https://github.com/Macaulay2/M2/issues/607) | [Submitted](https://github.com/Macaulay2/M2/pull/924) | Degree of concatenated matrices. 
-| [264](https://github.com/Macaulay2/M2/issues/264), [657](https://github.com/Macaulay2/M2/issues/657) | [Submitted](https://github.com/Macaulay2/M2/pull/928) | Fast exponentiation in prime characteristic.
+| [264](https://github.com/Macaulay2/M2/issues/264), [657](https://github.com/Macaulay2/M2/issues/657), [874]((https://github.com/Macaulay2/M2/issues/874) | [Submitted](https://github.com/Macaulay2/M2/pull/928) | Fast exponentiation in prime characteristic.
 | [605](https://github.com/Macaulay2/M2/issues/605) | Active    | The Jupyter one. |
 
 
