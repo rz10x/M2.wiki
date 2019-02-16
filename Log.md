@@ -4,7 +4,7 @@
 | Macaulay2/M2#740 | Macaulay2/M2#920
 | Macaulay2/M2#736<br/> Macaulay2/M2#607 | Macaulay2/M2#924 | Two separate issues have the same solution.
 | Macaulay2/M2#264<br/> Macaulay2/M2#657<br/> Macaulay2/M2#874 | Macaulay2/M2#928
-| Macaulay2/M2#605 | | The Jupyter one.
+| [605](/Macaulay2/M2/issues/605) | | The Jupyter one.
 
 ## Finished
 | Issue | Pull Request | Comments |
