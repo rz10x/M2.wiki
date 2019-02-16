@@ -1,10 +1,10 @@
 ## Ongoing
 | Issue |  Pull Request | Comments |
 |-------|--------|----------|
-| Macaulay2/M2#740 | Macaulay2/M2#920
-| Macaulay2/M2#736<br/> Macaulay2/M2#607 | Macaulay2/M2#924 | Two separate issues have the same solution.
-| [264](/Macaulay2/M2/issues/264)<br/> Macaulay2/M2#657<br/> Macaulay2/M2#874 | [928](/Macaulay2/M2/pull/928)
-| [605](/Macaulay2/M2/issues/605) | | The Jupyter one.
+| [#740](/Macaulay2/M2/issue/740) | [#920](/Macaulay2/M2/issue/920) | Fix RingZZ::lower_content().
+| [#736](/Macaulay2/M2/issue/736) [#607](/Macaulay2/M2/issue/607) | [#924](/Macaulay2/M2/issue/924) | Fix `isHomogeneous` and degree of concatenated matrices.
+| [#264](/Macaulay2/M2/issues/264) [#874](/Macaulay2/M2/issue/874) | [#928](/Macaulay2/M2/pull/928) | Fast exponentiation in prime char.
+| [#605](/Macaulay2/M2/issues/605) | | The Jupyter one.
 
 ## Finished
 | Issue | Pull Request | Comments |
