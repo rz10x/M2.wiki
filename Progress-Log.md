@@ -8,6 +8,7 @@
 | [607](https://github.com/Macaulay2/M2/issues/607) | [Submitted](https://github.com/Macaulay2/M2/pull/924) | Degree of concatenated matrices. 
 | [264](https://github.com/Macaulay2/M2/issues/264), [657](https://github.com/Macaulay2/M2/issues/657), [874](https://github.com/Macaulay2/M2/issues/874) | [Submitted](https://github.com/Macaulay2/M2/pull/928) | Fast exponentiation in prime characteristic.
 | [605](https://github.com/Macaulay2/M2/issues/605) | Active    | The Jupyter one. |
+| [824](https://github.com/Macaulay2/M2/issues/864) || Unit tests are disabled.
 
 
 Next, may be try:
